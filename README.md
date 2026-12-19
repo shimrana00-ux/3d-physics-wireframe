@@ -2,8 +2,6 @@
 
 Pseudo-3D wireframe cubes with gravity, tumbling rotation, and bouncing — all in one HTML file, no libraries. The 3D is done by hand: each cube's corners get rotated on three axes and projected onto a 2D canvas, with a perspective floor grid and soft shadows to sell the depth.
 
-Play: https://shimrana00-ux.github.io/3d-physics-wireframe/
-
 ![3D Physics Wireframe Engine demo](demo.svg)
 
 ## How to play
@@ -24,6 +22,6 @@ Cubes collide with each other, pick up spin when they bounce, and settle with fl
 
 ## Running it locally
 
-Open `index.html` in any browser. That's it — no build step, no dependencies.
+Open `index.html` in any browser. No build step, no dependencies.
 
 Built by Shimran Alam.
